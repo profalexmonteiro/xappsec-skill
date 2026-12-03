@@ -1,0 +1,20 @@
+# Conteúdo derivado das especificações O-RAN (copyright O-RAN ALLIANCE e.V.).
+# NÃO publicar: é gerado localmente por install.py a partir dos .docx de cada usuário.
+references/specs/
+references/requirements.json
+references/requirements-catalog.md
+references/sts-test-index.md
+*.docx
+*.pdf
+
+# Python
+__pycache__/
+*.pyc
+
+# Saídas do verificador em projetos de teste
+compliance/
+
+# Sistema
+desktop.ini
+.DS_Store
+Thumbs.db
